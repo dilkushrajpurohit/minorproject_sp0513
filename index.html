@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>hey z lib compressor </title>
+    </head>
+    <style>
+        .flexdiv{
+            display: flex;
+            width: 100vw;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            
+        }
+    </style>
+    <body>
+        <div class="flexdiv">
+        <h1>Hey welcome to the z lib compressor app </h1>
+        <p>hey it is the best place for compressing and decompressor</p>
+        <form action="/input" method="post" enctype="multipart/form-data">
+            file: upload here for compressing file  <input type="file" name="file"><br><br>
+            <button>compress</button>
+       
+        </form>
+        <form action="/output" method="post" enctype="multipart/form-data">
+            file: upload here for compressing file  <input type="file" name="file"><br><br>
+           
+            <button>decompress</button>
+        </form>
+</div>
+    </body>
+</html>
